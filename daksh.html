@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ayushi 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 40px 30px;
+      border-radius: 22px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+      max-width: 380px;
+      width: 90%;
+    }
+
+    h1 {
+      font-size: 2.3em;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: #ff2e63;
+      border: none;
+      color: white;
+      padding: 14px 26px;
+      font-size: 1.05em;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    button:hover {
+      background: #ff174f;
+      transform: scale(1.08);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .heart {
+      font-size: 3em;
+      animation: float 1.8s infinite ease-in-out;
+      margin-top: 20px;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Ayushi 💕</h1>
+    <p>
+      Every moment with you feels special.<br />
+      You make my world brighter ✨
+    </p>
+
+    <h2>Will you be my Valentine? 💘</h2>
+
+    <div class="buttons">
+      <button onclick="sayYes()">Yes 💖</button>
+      <button onclick="sayObviously()">Obviously Yes 😘</button>
+    </div>
+
+    <div id="response" class="hidden">
+      <h1>I knew it 😍</h1>
+      <p>You just made me the happiest 💞</p>
+      <div class="heart">❤️</div>
+    </div>
+  </div>
+
+  <script>
+    function sayYes() {
+      showResponse("You said YES 💖");
+    }
+
+    function sayObviously() {
+      showResponse("Obviously yes? I’m in love 😘");
+    }
+
+    function showResponse(message) {
+      document.querySelector(".buttons").style.display = "none";
+      document.querySelector("h2").innerText = message;
+      document.getElementById("response").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
